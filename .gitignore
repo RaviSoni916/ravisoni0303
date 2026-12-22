@@ -1,0 +1,17 @@
+# Temporary / local files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+.vscode/
+.idea/
+
+# Python (if used for data preparation)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Keep large or sensitive source data out of Git
+# data/raw/
+# data/private/
